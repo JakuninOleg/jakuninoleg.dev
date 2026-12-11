@@ -9,6 +9,7 @@ const allowedOrigins = new Set([
   "https://vneshablona.ru",
   "http://www.vneshablona.ru",
   "https://www.vneshablona.ru",
+  "https://daryamore.ru",
 ]);
 const maxBodyLength = 16_000;
 const maxFields = 30;
