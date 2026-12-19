@@ -1983,6 +1983,15 @@
 }
 
 .work-preview__small-image--contain img { object-fit: contain; object-position: center; }
+@media (min-width: 820px) {
+  .work-preview__more > .work-preview__small:first-child:nth-last-child(odd) {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    align-items: center;
+  }
+  .work-preview__more > .work-preview__small:first-child:nth-last-child(odd) .work-preview__small-copy { padding: clamp(1.25rem, 3vw, 3rem); }
+}
 .work-preview__small-image--paper { background: #f6ecd9; }
 .work-preview__small-image--paper img { object-fit: cover; object-position: center top; transform: scale(1.34); transform-origin: center top; }
 

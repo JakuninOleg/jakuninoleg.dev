@@ -28,6 +28,24 @@ const colors: Record<ServiceRoute, string> = {
   "web-applications": "#9d91f2", "design-redesign": "#f58c85", "seo-positioning": "#81d7b1",
   cms: "#69d9d0", "ai-solutions": "#aa9ef3",
 };
+
+const practiceExamples: Partial<Record<ServiceRoute, { section: string; ru: string; en: string }>> = {
+  "landing-pages": {
+    section: "booking",
+    ru: "Как я связал подарочный сертификат Дарьи с записью на сайте",
+    en: "How I connected a printed gift certificate to Darya’s booking form",
+  },
+  "design-redesign": {
+    section: "design",
+    ru: "Как я сделал меню читаемым на страницах с фотографиями",
+    en: "Compare the original and revised navigation over photography",
+  },
+  "seo-positioning": {
+    section: "search",
+    ru: "Как запросы в поиске повлияли на тексты страниц услуг",
+    en: "How I mapped two search intents to separate service pages",
+  },
+};
 const relatedCardArt: Partial<Record<ServiceRoute, { src: string; width: number; height: number }>> = {
   "landing-pages": { src: "/service-art/cards/related-landing.webp", width: 720, height: 512 },
   "product-catalogues": { src: "/service-art/cards/related-catalog.webp", width: 720, height: 480 },
@@ -99,6 +117,7 @@ export default async function ServiceDetailPage({ params }: Props) {
   const relatedRoutes = relatedByRoute[route];
   const related = relatedCopy[isRu ? "ru" : "en"][route];
   const artwork = serviceArt[route];
+  const practice = practiceExamples[route];
 
   return <>
     <a href="#main" className="skip-link">{nav("skipToContent")}</a>
@@ -154,6 +173,16 @@ export default async function ServiceDetailPage({ params }: Props) {
       <section className={styles.process} aria-labelledby="process-title"><div className="shell">
         <div className={styles.sectionHead}><p className={styles.kicker}>{route === "seo-positioning" ? "04" : "03"} / {isRu ? "ПРОЦЕСС" : "PROCESS"}</p><h2 id="process-title">{copy.processTitle}</h2></div>
         <ol className={styles.processGrid}>{copy.process.map((item, index) => <li key={item.title}><span>0{index + 1}</span><h3>{item.title}</h3><p>{item.text}</p></li>)}</ol>
+        {practice && (
+          <Link className={styles.practiceExample} href={`/${locale}/work/darya-more#${practice.section}`}>
+            <Image src="/projects/darya-more/desktop.webp" alt="" width={1425} height={819} sizes="195px" />
+            <span>
+              <small>{isRu ? "Из практики · Дарья Море" : "Case study · Darya More"}</small>
+              {isRu ? practice.ru : practice.en}
+            </span>
+            <span aria-hidden="true">↗</span>
+          </Link>
+        )}
       </div></section>
 
       <section className={styles.faq} aria-labelledby="faq-title"><div className={`shell ${styles.faqGrid}`}><div><p className={styles.kicker}>{route === "seo-positioning" ? "05" : "04"} / FAQ</p><h2 id="faq-title">{isRu ? "Частые вопросы" : "Common questions"}</h2></div><FaqList items={[...copy.faq, ...serviceFaqExtra[isRu ? "ru" : "en"][route]]} /></div></section>

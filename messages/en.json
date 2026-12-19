@@ -49,6 +49,13 @@
     "title": "Products already in use",
     "screenshotAlt": "Screenshot of {title}",
     "projects": {
+      "darya-more": {
+        "title": "Darya More",
+        "tag": "Private practice · Sochi",
+        "summary": "I gave singing bowl sessions and women’s circles separate pages, built a card exercise and connected a printed gift certificate to the booking form.",
+        "result": "Open daryamore.ru",
+        "imageAlt": "Darya Yakunina’s homepage with a choice of private sessions and women’s circles in Sochi"
+      },
       "el-bebe": {
         "title": "El Bebe preschool",
         "tag": "Private preschool · Astro and EmDash",

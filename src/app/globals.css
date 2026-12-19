@@ -645,6 +645,17 @@ body:has(.product-case-page) .topbar .brand {
 .portfolio-card--featured .portfolio-card__copy h2 { font-size: clamp(2.5rem,4vw,4.2rem); }
 .portfolio-card--featured .portfolio-card__action { width: 100%; margin-top: 2rem; }
 .portfolio-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.4rem; }
+.portfolio-card[href$="/work/darya-more"] .portfolio-card__number { top: auto; bottom: 1rem; }
+@media (min-width: 820px) {
+  .portfolio-grid > .portfolio-card:first-child:nth-last-child(odd) {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    align-items: center;
+  }
+  .portfolio-grid > .portfolio-card:first-child:nth-last-child(odd) .portfolio-card__image { aspect-ratio: auto; background: transparent; }
+  .portfolio-grid > .portfolio-card:first-child:nth-last-child(odd) .portfolio-card__image img { height: auto; aspect-ratio: 16/9; }
+}
 
 .case-hero { padding-top: clamp(7rem,9vw,8.5rem); padding-bottom: 2.5rem; }
 .case-back { display: inline-block; margin-bottom: clamp(2.5rem,4vw,3.5rem); }

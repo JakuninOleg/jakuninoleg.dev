@@ -67,6 +67,8 @@
 .advantageGrid p { margin: 0; color: #455660; font-size: .84rem; line-height: 1.5; }
 .advantageLink { display: inline-block; margin-top: 2rem; color: #075c76; font-weight: 800; }
 .advantageLink:hover { color: #0b1b27; }
+.projectLinks { display: flex; flex-wrap: wrap; gap: .75rem 1.65rem; margin-top: 2rem; }
+.projectLinks .advantageLink { margin-top: 0; }
 .advantageVisual { position: relative; min-height: 34rem; align-self: stretch; background: radial-gradient(circle at 50% 60%, rgba(255,194,57,.9) 0 23%, transparent 23.2%); }
 .advantageVisual:before { content: ""; position: absolute; left: 8%; right: 8%; bottom: 4rem; height: 2px; background: #0b1b27; }
 .advantageVisual img { position: absolute; bottom: 1.7rem; left: 50%; width: min(100%, 30rem); height: auto; transform: translateX(-50%); filter: drop-shadow(1rem 1.2rem 1rem rgba(23, 40, 49, .18)); }

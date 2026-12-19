@@ -351,6 +351,7 @@
 .cta:hover {
   background: #982439;
 }
+.moreWork { color: var(--plum); text-decoration: underline; text-underline-offset: .2em; font-weight: 700; }
 
 @media (max-width: 760px) {
   .hero {

@@ -1,4 +1,5 @@
 import { elBebeSiteUrl } from "./el-bebe-case";
+import { daryaMoreSite } from "./darya-more-case";
 
 export const site = {
   name: "Jakunin Oleg",
@@ -24,6 +25,15 @@ export type ProjectMeta = {
 };
 
 export const projectsMeta: ProjectMeta[] = [
+  {
+    id: "darya-more",
+    title: "Дарья Море",
+    stack: ["HTML", "CSS", "JavaScript", "Node.js"],
+    image: "/projects/darya-more/desktop.webp",
+    href: daryaMoreSite,
+    accent: "#F6B990",
+    imageFit: "cover",
+  },
   {
     id: "el-bebe",
     title: "El Bebe",

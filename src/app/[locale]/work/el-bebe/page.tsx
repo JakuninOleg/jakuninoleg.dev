@@ -177,7 +177,12 @@ export default async function ElBebePage({ params }: Props) {
         <section className={`shell ${styles.section}`}>
           <div className={styles.intro}>
             <h2>{c.visit}</h2>
-            <p>{c.visitText}</p>
+            <div className={styles.copy}>
+              <p>{c.visitText}</p>
+              <p><Link className={styles.moreWork} href={`/${locale}/work/darya-more#booking`}>
+                {locale === "ru" ? "Другой пример записи — по подарочному сертификату на сайте «Дарья Море»" : "Another booking flow — redeeming a gift certificate on Darya More"} ↗
+              </Link></p>
+            </div>
           </div>
         </section>
 

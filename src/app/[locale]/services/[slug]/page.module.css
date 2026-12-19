@@ -73,6 +73,26 @@
 .processGrid { list-style: none; margin: 0; padding: 0; }
 .processGrid li { padding: 1.3rem 0 0; border-top: 1px solid rgba(156, 204, 221, .28); }
 .processGrid h3 { margin-top: 1.5rem; }
+.practiceExample {
+  display: grid;
+  grid-template-columns: minmax(110px, 185px) 1fr auto;
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2.6rem);
+  margin-top: 3rem;
+  padding: 1.25rem 0;
+  border-block: 1px solid #9cccdd40;
+  font-size: clamp(1.05rem, 2vw, 1.55rem);
+  line-height: 1.25;
+  font-weight: 650;
+  color: #eef7fa;
+}
+.practiceExample img { width: 100%; height: auto; border-radius: .55rem; }
+.practiceExample small { display: block; color: var(--service-accent); margin-bottom: .45rem; font-size: .88rem; }
+.practiceExample:hover, .practiceExample > span:last-child { color: var(--service-accent); }
+@media (max-width: 580px) {
+  .practiceExample { grid-template-columns: 1fr auto; }
+  .practiceExample img { display: none; }
+}
 .faq { border-top: 1px solid rgba(156, 204, 221, .18); background: #0b1823; }
 .faqGrid { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr); gap: 3rem; }
 .faqItem { border-bottom: 1px solid rgba(156, 204, 221, .25); }

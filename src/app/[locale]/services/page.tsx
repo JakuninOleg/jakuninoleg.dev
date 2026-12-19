@@ -127,7 +127,10 @@ export default async function ServicesPage({ params }: Props) {
             <h2 id="advantage-title">{t("advantageTitle")}</h2>
             <p>{t("advantageLead")}</p>
             <div className={styles.advantageGrid}>{advantages.map((item) => <div key={item.title}><h3>{item.title}</h3><p>{item.text}</p></div>)}</div>
-            <Link href={`/${locale}/work/vne-shablona`} className={styles.advantageLink}>{t("advantageLink")} ↗</Link>
+            <div className={styles.projectLinks}>
+              <Link href={`/${locale}/work/vne-shablona`} className={styles.advantageLink}>{locale === "ru" ? "Лендинг «Вне шаблона»" : "Vne Shablona landing page"} ↗</Link>
+              <Link href={`/${locale}/work/darya-more`} className={styles.advantageLink}>{locale === "ru" ? "Сайт «Дарья Море»" : "Darya More website"} ↗</Link>
+            </div>
           </div>
           <div className={styles.advantageVisual} aria-hidden="true"><span>BUILD / OWN / GROW</span><Image src="/mascot/mascot-base.webp" alt="" width={1024} height={1024} sizes="(max-width: 650px) 80vw, 34vw" /></div>
         </div></section>
